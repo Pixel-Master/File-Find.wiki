@@ -5,6 +5,13 @@
 
 A macOS UI Utility that helps you find Files easier.
 
+## Content
+- [Features](https://github.com/Pixel-Master/File-Find/wiki/features)
+- [FAQ](https://github.com/Pixel-Master/File-Find/wiki/faq)
+- [Install](https://github.com/Pixel-Master/File-Find/wiki/Install)
+- [Running from Source](https://github.com/Pixel-Master/File-Find/wiki/Install#running-from-source)
+- [Roadmap](https://github.com/Pixel-Master/File-Find/wiki/roadmap)
+
 ## Features
 - Choose Filter which Files to include:
 	* Name
@@ -14,7 +21,9 @@ A macOS UI Utility that helps you find Files easier.
 	* Directory to search in
 	* File Size
 	* Search for Folders
+    * Fn-match (Unix shell-style wildcards)
     * Search for File Content
+    * Date Created and Modified
 - Search for Files and export Searches
 
 - Choose options for Files:
